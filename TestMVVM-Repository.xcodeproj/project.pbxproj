@@ -1,0 +1,666 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B5724D902EE754A600C16FFF /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B5724D8A2EE754A600C16FFF /* Preview Assets.xcassets */; };
+		B5724D912EE754A600C16FFF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B5724D8C2EE754A600C16FFF /* Assets.xcassets */; };
+		B5724D922EE754A600C16FFF /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5724D8D2EE754A600C16FFF /* RootView.swift */; };
+		B5724D932EE754A600C16FFF /* TestMVVM_RepositoryApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5724D8E2EE754A600C16FFF /* TestMVVM_RepositoryApp.swift */; };
+		B5724D9B2EE754F500C16FFF /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5724D9A2EE754F500C16FFF /* LoginView.swift */; };
+		B5724D9D2EE7550A00C16FFF /* UserdetailDM.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5724D9C2EE7550A00C16FFF /* UserdetailDM.swift */; };
+		B5724D9F2EE7551400C16FFF /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5724D9E2EE7551400C16FFF /* AuthViewModel.swift */; };
+		B5724DA52EE7556000C16FFF /* GoogleAuthServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5724DA42EE7556000C16FFF /* GoogleAuthServices.swift */; };
+		B5724DA72EE7556B00C16FFF /* AppleAuthServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5724DA62EE7556B00C16FFF /* AppleAuthServices.swift */; };
+		B5724DAA2EE755BF00C16FFF /* APIConstant.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5724DA92EE755BF00C16FFF /* APIConstant.swift */; };
+		B5724DAC2EE755CE00C16FFF /* APIManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5724DAB2EE755CE00C16FFF /* APIManager.swift */; };
+		B5724DAF2EE7560700C16FFF /* Router.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5724DAE2EE7560700C16FFF /* Router.swift */; };
+		B5724DB12EE7564900C16FFF /* AuthRouterFlow.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5724DB02EE7564900C16FFF /* AuthRouterFlow.swift */; };
+		B5724DB52EE7566700C16FFF /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5724DB42EE7566700C16FFF /* HomeView.swift */; };
+		B5724DB82EE756DF00C16FFF /* GeomatryGlobal.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5724DB72EE756DF00C16FFF /* GeomatryGlobal.swift */; };
+		B5724DBB2EE7571100C16FFF /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = B5724DBA2EE7571100C16FFF /* GoogleSignIn */; };
+		B5724DBD2EE7571100C16FFF /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = B5724DBC2EE7571100C16FFF /* GoogleSignInSwift */; };
+		B5724DBF2EE7579500C16FFF /* Constant.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5724DBE2EE7579500C16FFF /* Constant.swift */; };
+		B5724DC12EE757D700C16FFF /* SignUpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5724DC02EE757D700C16FFF /* SignUpView.swift */; };
+		B5724DC32EE757E600C16FFF /* ResetPasswordView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5724DC22EE757E600C16FFF /* ResetPasswordView.swift */; };
+		B5724DC62EE7591300C16FFF /* AlertMessaggeManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5724DC52EE7591300C16FFF /* AlertMessaggeManager.swift */; };
+		B5724DC82EE7594600C16FFF /* AuthRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5724DC72EE7594600C16FFF /* AuthRepository.swift */; };
+		B5724DCA2EE7596000C16FFF /* AuthRepositryImp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5724DC92EE7596000C16FFF /* AuthRepositryImp.swift */; };
+		B5724DCC2EE7597C00C16FFF /* MockAuthRepositryImp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5724DCB2EE7597C00C16FFF /* MockAuthRepositryImp.swift */; };
+		B5724DD02EE759B900C16FFF /* AuthRemoteDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5724DCF2EE759B900C16FFF /* AuthRemoteDataSource.swift */; };
+		B5724DD22EE759E600C16FFF /* AuthLocalDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5724DD12EE759E600C16FFF /* AuthLocalDataSource.swift */; };
+		B5724DD42EE75A0800C16FFF /* ProfileRealmObject.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5724DD32EE75A0800C16FFF /* ProfileRealmObject.swift */; };
+		B5724DDF2EE75AC500C16FFF /* RealmSwift in Frameworks */ = {isa = PBXBuildFile; productRef = B5724DDE2EE75AC500C16FFF /* RealmSwift */; };
+		B5724DE22EE75B3000C16FFF /* CommonModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5724DE12EE75B3000C16FFF /* CommonModel.swift */; };
+		B5D7C8AB2F084DBA00D1F484 /* Toast.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5D7C8AA2F084DBA00D1F484 /* Toast.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		B5724DD92EE75A4100C16FFF /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		B5724D792EE7548400C16FFF /* TestMVVM-Repository.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "TestMVVM-Repository.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B5724D8A2EE754A600C16FFF /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		B5724D8C2EE754A600C16FFF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B5724D8D2EE754A600C16FFF /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		B5724D8E2EE754A600C16FFF /* TestMVVM_RepositoryApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestMVVM_RepositoryApp.swift; sourceTree = "<group>"; };
+		B5724D9A2EE754F500C16FFF /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		B5724D9C2EE7550A00C16FFF /* UserdetailDM.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserdetailDM.swift; sourceTree = "<group>"; };
+		B5724D9E2EE7551400C16FFF /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		B5724DA42EE7556000C16FFF /* GoogleAuthServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoogleAuthServices.swift; sourceTree = "<group>"; };
+		B5724DA62EE7556B00C16FFF /* AppleAuthServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleAuthServices.swift; sourceTree = "<group>"; };
+		B5724DA92EE755BF00C16FFF /* APIConstant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIConstant.swift; sourceTree = "<group>"; };
+		B5724DAB2EE755CE00C16FFF /* APIManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIManager.swift; sourceTree = "<group>"; };
+		B5724DAE2EE7560700C16FFF /* Router.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Router.swift; sourceTree = "<group>"; };
+		B5724DB02EE7564900C16FFF /* AuthRouterFlow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthRouterFlow.swift; sourceTree = "<group>"; };
+		B5724DB42EE7566700C16FFF /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		B5724DB72EE756DF00C16FFF /* GeomatryGlobal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeomatryGlobal.swift; sourceTree = "<group>"; };
+		B5724DBE2EE7579500C16FFF /* Constant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constant.swift; sourceTree = "<group>"; };
+		B5724DC02EE757D700C16FFF /* SignUpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpView.swift; sourceTree = "<group>"; };
+		B5724DC22EE757E600C16FFF /* ResetPasswordView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResetPasswordView.swift; sourceTree = "<group>"; };
+		B5724DC52EE7591300C16FFF /* AlertMessaggeManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertMessaggeManager.swift; sourceTree = "<group>"; };
+		B5724DC72EE7594600C16FFF /* AuthRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthRepository.swift; sourceTree = "<group>"; };
+		B5724DC92EE7596000C16FFF /* AuthRepositryImp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthRepositryImp.swift; sourceTree = "<group>"; };
+		B5724DCB2EE7597C00C16FFF /* MockAuthRepositryImp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockAuthRepositryImp.swift; sourceTree = "<group>"; };
+		B5724DCF2EE759B900C16FFF /* AuthRemoteDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthRemoteDataSource.swift; sourceTree = "<group>"; };
+		B5724DD12EE759E600C16FFF /* AuthLocalDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthLocalDataSource.swift; sourceTree = "<group>"; };
+		B5724DD32EE75A0800C16FFF /* ProfileRealmObject.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileRealmObject.swift; sourceTree = "<group>"; };
+		B5724DE12EE75B3000C16FFF /* CommonModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommonModel.swift; sourceTree = "<group>"; };
+		B5D7C8AA2F084DBA00D1F484 /* Toast.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Toast.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B5724D762EE7548400C16FFF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B5724DDF2EE75AC500C16FFF /* RealmSwift in Frameworks */,
+				B5724DBB2EE7571100C16FFF /* GoogleSignIn in Frameworks */,
+				B5724DBD2EE7571100C16FFF /* GoogleSignInSwift in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B5724D702EE7548400C16FFF = {
+			isa = PBXGroup;
+			children = (
+				B5724D8F2EE754A600C16FFF /* TestMVVM-Repository */,
+				B5724DDA2EE75A9200C16FFF /* Frameworks */,
+				B5724D7A2EE7548400C16FFF /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B5724D7A2EE7548400C16FFF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B5724D792EE7548400C16FFF /* TestMVVM-Repository.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B5724D8B2EE754A600C16FFF /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				B5724D8A2EE754A600C16FFF /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		B5724D8F2EE754A600C16FFF /* TestMVVM-Repository */ = {
+			isa = PBXGroup;
+			children = (
+				B5724DE02EE75B1200C16FFF /* SharedModel */,
+				B5724DC42EE7590700C16FFF /* Helper */,
+				B5724DB62EE756CE00C16FFF /* Utilitites */,
+				B5724DA22EE7552B00C16FFF /* Networking */,
+				B5724DA82EE7558500C16FFF /* Features */,
+				B5724D8B2EE754A600C16FFF /* Preview Content */,
+				B5724D8C2EE754A600C16FFF /* Assets.xcassets */,
+				B5724DAD2EE755EC00C16FFF /* Root */,
+			);
+			path = "TestMVVM-Repository";
+			sourceTree = "<group>";
+		};
+		B5724D942EE754AA00C16FFF /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				B5724D972EE754BD00C16FFF /* Router+Auth */,
+				B5724D962EE754B500C16FFF /* Data */,
+				B5724D992EE754CC00C16FFF /* ViewModel */,
+				B5724DA32EE7555000C16FFF /* Services */,
+				B5724D952EE754AF00C16FFF /* Model */,
+				B5724D982EE754C800C16FFF /* View */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		B5724D952EE754AF00C16FFF /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				B5724D9C2EE7550A00C16FFF /* UserdetailDM.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		B5724D962EE754B500C16FFF /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				B5724DA12EE7551F00C16FFF /* Datasource */,
+				B5724DA02EE7551800C16FFF /* Repository */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		B5724D972EE754BD00C16FFF /* Router+Auth */ = {
+			isa = PBXGroup;
+			children = (
+				B5724DB02EE7564900C16FFF /* AuthRouterFlow.swift */,
+			);
+			path = "Router+Auth";
+			sourceTree = "<group>";
+		};
+		B5724D982EE754C800C16FFF /* View */ = {
+			isa = PBXGroup;
+			children = (
+				B5724D9A2EE754F500C16FFF /* LoginView.swift */,
+				B5724DC02EE757D700C16FFF /* SignUpView.swift */,
+				B5724DC22EE757E600C16FFF /* ResetPasswordView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		B5724D992EE754CC00C16FFF /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				B5724D9E2EE7551400C16FFF /* AuthViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		B5724DA02EE7551800C16FFF /* Repository */ = {
+			isa = PBXGroup;
+			children = (
+				B5724DC72EE7594600C16FFF /* AuthRepository.swift */,
+				B5724DC92EE7596000C16FFF /* AuthRepositryImp.swift */,
+				B5724DCB2EE7597C00C16FFF /* MockAuthRepositryImp.swift */,
+			);
+			path = Repository;
+			sourceTree = "<group>";
+		};
+		B5724DA12EE7551F00C16FFF /* Datasource */ = {
+			isa = PBXGroup;
+			children = (
+				B5724DCE2EE7599B00C16FFF /* Remote */,
+				B5724DCD2EE7599600C16FFF /* Local */,
+			);
+			path = Datasource;
+			sourceTree = "<group>";
+		};
+		B5724DA22EE7552B00C16FFF /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				B5724DA92EE755BF00C16FFF /* APIConstant.swift */,
+				B5724DAB2EE755CE00C16FFF /* APIManager.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		B5724DA32EE7555000C16FFF /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B5724DA42EE7556000C16FFF /* GoogleAuthServices.swift */,
+				B5724DA62EE7556B00C16FFF /* AppleAuthServices.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		B5724DA82EE7558500C16FFF /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				B5724DB22EE7565400C16FFF /* Home */,
+				B5724D942EE754AA00C16FFF /* Auth */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		B5724DAD2EE755EC00C16FFF /* Root */ = {
+			isa = PBXGroup;
+			children = (
+				B5724D8D2EE754A600C16FFF /* RootView.swift */,
+				B5724D8E2EE754A600C16FFF /* TestMVVM_RepositoryApp.swift */,
+				B5724DAE2EE7560700C16FFF /* Router.swift */,
+			);
+			path = Root;
+			sourceTree = "<group>";
+		};
+		B5724DB22EE7565400C16FFF /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				B5724DB32EE7565E00C16FFF /* View */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		B5724DB32EE7565E00C16FFF /* View */ = {
+			isa = PBXGroup;
+			children = (
+				B5724DB42EE7566700C16FFF /* HomeView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		B5724DB62EE756CE00C16FFF /* Utilitites */ = {
+			isa = PBXGroup;
+			children = (
+				B5724DB72EE756DF00C16FFF /* GeomatryGlobal.swift */,
+				B5724DBE2EE7579500C16FFF /* Constant.swift */,
+				B5D7C8AA2F084DBA00D1F484 /* Toast.swift */,
+			);
+			path = Utilitites;
+			sourceTree = "<group>";
+		};
+		B5724DC42EE7590700C16FFF /* Helper */ = {
+			isa = PBXGroup;
+			children = (
+				B5724DC52EE7591300C16FFF /* AlertMessaggeManager.swift */,
+			);
+			path = Helper;
+			sourceTree = "<group>";
+		};
+		B5724DCD2EE7599600C16FFF /* Local */ = {
+			isa = PBXGroup;
+			children = (
+				B5724DD12EE759E600C16FFF /* AuthLocalDataSource.swift */,
+				B5724DD32EE75A0800C16FFF /* ProfileRealmObject.swift */,
+			);
+			path = Local;
+			sourceTree = "<group>";
+		};
+		B5724DCE2EE7599B00C16FFF /* Remote */ = {
+			isa = PBXGroup;
+			children = (
+				B5724DCF2EE759B900C16FFF /* AuthRemoteDataSource.swift */,
+			);
+			path = Remote;
+			sourceTree = "<group>";
+		};
+		B5724DDA2EE75A9200C16FFF /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		B5724DE02EE75B1200C16FFF /* SharedModel */ = {
+			isa = PBXGroup;
+			children = (
+				B5724DE12EE75B3000C16FFF /* CommonModel.swift */,
+			);
+			path = SharedModel;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B5724D782EE7548400C16FFF /* TestMVVM-Repository */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B5724D872EE7548500C16FFF /* Build configuration list for PBXNativeTarget "TestMVVM-Repository" */;
+			buildPhases = (
+				B5724D752EE7548400C16FFF /* Sources */,
+				B5724D762EE7548400C16FFF /* Frameworks */,
+				B5724D772EE7548400C16FFF /* Resources */,
+				B5724DD92EE75A4100C16FFF /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "TestMVVM-Repository";
+			packageProductDependencies = (
+				B5724DBA2EE7571100C16FFF /* GoogleSignIn */,
+				B5724DBC2EE7571100C16FFF /* GoogleSignInSwift */,
+				B5724DDE2EE75AC500C16FFF /* RealmSwift */,
+			);
+			productName = "TestMVVM-Repository";
+			productReference = B5724D792EE7548400C16FFF /* TestMVVM-Repository.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B5724D712EE7548400C16FFF /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					B5724D782EE7548400C16FFF = {
+						CreatedOnToolsVersion = 16.2;
+					};
+				};
+			};
+			buildConfigurationList = B5724D742EE7548400C16FFF /* Build configuration list for PBXProject "TestMVVM-Repository" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B5724D702EE7548400C16FFF;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				B5724DB92EE7571100C16FFF /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+				B5724DDB2EE75AC500C16FFF /* XCRemoteSwiftPackageReference "realm-swift" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B5724D7A2EE7548400C16FFF /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B5724D782EE7548400C16FFF /* TestMVVM-Repository */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B5724D772EE7548400C16FFF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B5724D902EE754A600C16FFF /* Preview Assets.xcassets in Resources */,
+				B5724D912EE754A600C16FFF /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B5724D752EE7548400C16FFF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B5724DD42EE75A0800C16FFF /* ProfileRealmObject.swift in Sources */,
+				B5724DD02EE759B900C16FFF /* AuthRemoteDataSource.swift in Sources */,
+				B5724DCC2EE7597C00C16FFF /* MockAuthRepositryImp.swift in Sources */,
+				B5724DAA2EE755BF00C16FFF /* APIConstant.swift in Sources */,
+				B5724DC12EE757D700C16FFF /* SignUpView.swift in Sources */,
+				B5724D9F2EE7551400C16FFF /* AuthViewModel.swift in Sources */,
+				B5724DC32EE757E600C16FFF /* ResetPasswordView.swift in Sources */,
+				B5724DAF2EE7560700C16FFF /* Router.swift in Sources */,
+				B5724DB82EE756DF00C16FFF /* GeomatryGlobal.swift in Sources */,
+				B5724DD22EE759E600C16FFF /* AuthLocalDataSource.swift in Sources */,
+				B5724D9D2EE7550A00C16FFF /* UserdetailDM.swift in Sources */,
+				B5724DAC2EE755CE00C16FFF /* APIManager.swift in Sources */,
+				B5724D9B2EE754F500C16FFF /* LoginView.swift in Sources */,
+				B5724DBF2EE7579500C16FFF /* Constant.swift in Sources */,
+				B5724DE22EE75B3000C16FFF /* CommonModel.swift in Sources */,
+				B5724DCA2EE7596000C16FFF /* AuthRepositryImp.swift in Sources */,
+				B5724D922EE754A600C16FFF /* RootView.swift in Sources */,
+				B5724DA52EE7556000C16FFF /* GoogleAuthServices.swift in Sources */,
+				B5724DA72EE7556B00C16FFF /* AppleAuthServices.swift in Sources */,
+				B5724DB52EE7566700C16FFF /* HomeView.swift in Sources */,
+				B5724DB12EE7564900C16FFF /* AuthRouterFlow.swift in Sources */,
+				B5724DC82EE7594600C16FFF /* AuthRepository.swift in Sources */,
+				B5D7C8AB2F084DBA00D1F484 /* Toast.swift in Sources */,
+				B5724D932EE754A600C16FFF /* TestMVVM_RepositoryApp.swift in Sources */,
+				B5724DC62EE7591300C16FFF /* AlertMessaggeManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		B5724D852EE7548500C16FFF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B5724D862EE7548500C16FFF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B5724D882EE7548500C16FFF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"TestMVVM-Repository/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ios.ibartss.TestMVVM-Repository";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B5724D892EE7548500C16FFF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"TestMVVM-Repository/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ios.ibartss.TestMVVM-Repository";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B5724D742EE7548400C16FFF /* Build configuration list for PBXProject "TestMVVM-Repository" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B5724D852EE7548500C16FFF /* Debug */,
+				B5724D862EE7548500C16FFF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B5724D872EE7548500C16FFF /* Build configuration list for PBXNativeTarget "TestMVVM-Repository" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B5724D882EE7548500C16FFF /* Debug */,
+				B5724D892EE7548500C16FFF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		B5724DB92EE7571100C16FFF /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.0.0;
+			};
+		};
+		B5724DDB2EE75AC500C16FFF /* XCRemoteSwiftPackageReference "realm-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/realm/realm-swift.git";
+			requirement = {
+				branch = master;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B5724DBA2EE7571100C16FFF /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B5724DB92EE7571100C16FFF /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		B5724DBC2EE7571100C16FFF /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B5724DB92EE7571100C16FFF /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+		B5724DDE2EE75AC500C16FFF /* RealmSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B5724DDB2EE75AC500C16FFF /* XCRemoteSwiftPackageReference "realm-swift" */;
+			productName = RealmSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = B5724D712EE7548400C16FFF /* Project object */;
+}
